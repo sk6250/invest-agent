@@ -1,0 +1,6 @@
+TITLE: Diversification
+SOURCE: SYNTHETIC (written for this demo, not official guidance)
+TOPIC: risk
+LAST_REVIEWED: 2026-11
+
+Diversification means spreading money across different investments so that one poor result does less damage. A fund holds many companies or bonds, which spreads risk compared with owning a single company. Diversification can reduce some risks but does not remove them, and it cannot prevent losses when a whole market falls.

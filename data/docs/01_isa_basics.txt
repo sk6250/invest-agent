@@ -1,0 +1,6 @@
+TITLE: Stocks and shares ISA basics
+SOURCE: SYNTHETIC (written for this demo, not official guidance)
+TOPIC: isa
+LAST_REVIEWED: 2026-11
+
+A stocks and shares ISA is an account in which investments can grow, with tax advantages set by government rules. You choose investments, such as funds, inside the account. The value can rise and fall, and you may get back less than you put in. Each tax year has a limit on how much can be paid into ISAs overall, so check the current limit and rules on gov.uk. Cash ISAs are a different type: they hold savings, not investments.

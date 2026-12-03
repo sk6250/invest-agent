@@ -1,0 +1,6 @@
+TITLE: How compound growth works
+SOURCE: SYNTHETIC (written for this demo, not official guidance)
+TOPIC: growth
+LAST_REVIEWED: 2026-11
+
+Compound growth means you earn returns on your earlier returns as well as on your original money. Example, for illustration only: 1,000 pounds growing at 5 percent a year becomes 1,050 pounds after year one and about 1,102.50 pounds after year two. Real investment returns are not fixed and can be negative in some years. The length of time money stays invested can have a large effect on the result.

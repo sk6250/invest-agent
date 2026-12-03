@@ -1,0 +1,16 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets: never commit keys
+.env
+*.key
+
+# Generated at run time
+data/cache/
+data/logs/
+data/usage.json
+data/escalations*.jsonl
+.venv312/
+data/demo_usage.json

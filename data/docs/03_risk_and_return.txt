@@ -1,0 +1,6 @@
+TITLE: Risk and return
+SOURCE: SYNTHETIC (written for this demo, not official guidance)
+TOPIC: risk
+LAST_REVIEWED: 2026-11
+
+Higher potential returns usually come with a higher risk of loss. Risk means the value can fall, sometimes sharply, and may take years to recover. Your time horizon, how much loss you could cope with, and your goals all affect how much risk may suit you. Past performance does not predict future results.

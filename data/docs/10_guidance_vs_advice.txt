@@ -1,0 +1,6 @@
+TITLE: Guidance versus advice
+SOURCE: SYNTHETIC (written for this demo, not official guidance)
+TOPIC: regulation
+LAST_REVIEWED: 2026-11
+
+Guidance gives general information to help someone understand their options. Regulated advice is a personal recommendation about what a specific person should buy or do, and it must come from an authorised firm. A guidance service should explain concepts and trade-offs, avoid naming specific products to buy, and send requests for a personal recommendation to a human adviser.

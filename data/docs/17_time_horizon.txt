@@ -1,0 +1,6 @@
+TITLE: Time horizon and investing
+SOURCE: SYNTHETIC (written for this demo, not official guidance)
+TOPIC: risk
+LAST_REVIEWED: 2026-11
+
+Time horizon is how long you expect to keep money invested before you need it. A longer horizon gives investments more time to recover from falls, but it does not remove the risk of loss. Money needed within a few years is usually kept in cash.

@@ -1,0 +1,6 @@
+TITLE: Rebalancing a portfolio
+SOURCE: SYNTHETIC (written for this demo, not official guidance)
+TOPIC: risk
+LAST_REVIEWED: 2026-11
+
+Rebalancing means returning a mix of investments to its intended balance after markets move. It can keep risk closer to what you chose, but it may involve costs and tax, so check the details before acting.

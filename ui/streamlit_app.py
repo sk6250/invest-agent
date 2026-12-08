@@ -22,7 +22,7 @@ SAMPLES = [
     "How do I get a mortgage for a house?",
 ]
 
-st.set_page_config(page_title="Investment Guidance Agent", page_icon="🧭", layout="wide")
+st.set_page_config(page_title="Investment AI Solution", page_icon="🧭", layout="wide")
 st.session_state.setdefault("visitor", uuid.uuid4().hex[:8])
 st.session_state.setdefault("question", "")
 
@@ -31,7 +31,20 @@ def pick(q: str) -> None:
     st.session_state["question"] = q
 
 
-st.title("🧭 Investment Guidance Agent")
+st.title("🧭 Investment AI Solution")
+st.markdown("""
+**How we differ from a normal AI chatbot**
+
+| A normal AI chatbot | Investment AI Solution |
+|---|---|
+| Answers from its general memory | Answers only from reviewed notes and official pages |
+| Can state guesses confidently | Shows the evidence and the route it took |
+| Single step, no checks | Five stages, with a compliance check and a fairness check |
+| Gives no escalation path | Escalates to a human when it cannot support an answer |
+| No usage limits | Per-user daily limit and a budget cap |
+
+We do not recommend specific products or promise returns.
+""")
 st.warning("Guidance only, not financial advice. Prototype with a small synthetic knowledge base.")
 st.caption("Mode: " + ("Mock LLM (free placeholder model)" if settings.use_mock_llm
                        else "Real Claude (each question costs money)"))

@@ -4,6 +4,7 @@ from datetime import datetime
 from pathlib import Path
 
 from app.agents.fairness import LOW_CONFIDENCE
+from app.knowledge import escalation_draft
 from app.state import Decision, SessionState
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -24,6 +25,7 @@ def queue_for_human(state: SessionState) -> None:
         "intent": state.intent.category if state.intent else None,
         "flags": state.compliance_flags,
         "trace": [f"{t.agent}: {t.note}" for t in state.trace],
+        "draft_email": escalation_draft(state),
     }
     with ESCALATION_FILE.open("a", encoding="utf-8") as f:
         f.write(json.dumps(row) + "\n")

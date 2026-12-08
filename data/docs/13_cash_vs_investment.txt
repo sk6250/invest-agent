@@ -1,0 +1,6 @@
+TITLE: Cash ISAs versus stocks and shares ISAs
+SOURCE: SYNTHETIC (written for this demo, not official guidance)
+TOPIC: isa
+LAST_REVIEWED: 2026-11
+
+A cash ISA holds savings and pays interest, and its value does not normally fall in cash terms. A stocks and shares ISA holds investments whose value can rise and fall. The right choice depends on your goals, time horizon and tolerance for loss.

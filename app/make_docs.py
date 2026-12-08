@@ -71,6 +71,39 @@ DOCS = [
      "it must come from an authorised firm. A guidance service should explain concepts and "
      "trade-offs, avoid naming specific products to buy, and send requests for a personal "
      "recommendation to a human adviser."),
+    ("regular_saving", "Regular saving versus a lump sum", "planning",
+     "Some people invest a fixed amount each month, which is called regular saving. Others invest "
+     "a lump sum at once. Regular saving spreads the timing of purchases, so you buy at different "
+     "prices over time. Neither approach guarantees a better result, and both carry risk of loss."),
+    ("starting_small", "Starting to invest with small amounts", "planning",
+     "Many providers let you start with modest regular amounts. Before starting, check your "
+     "emergency savings and any expensive debts. Think about how long you can leave the money "
+     "invested, and remember that short-term needs are better met with cash savings."),
+    ("cash_vs_investment", "Cash ISAs versus stocks and shares ISAs", "isa",
+     "A cash ISA holds savings and pays interest, and its value does not normally fall in cash "
+     "terms. A stocks and shares ISA holds investments whose value can rise and fall. The right "
+     "choice depends on your goals, time horizon and tolerance for loss."),
+    ("fund_types", "Types of fund", "funds",
+     "A fund pools money from many investors to buy a range of assets, such as shares or bonds. "
+     "Funds differ in what they invest in, how they are managed and what they charge. Read the "
+     "fund's key information document before deciding, and note that past performance does not "
+     "predict future results."),
+    ("index_funds", "Index tracking funds", "funds",
+     "An index tracking fund aims to follow the performance of a market index rather than pick "
+     "individual investments. Costs are often lower than actively managed funds, but the fund "
+     "still falls when the market it tracks falls."),
+    ("inflation", "Inflation and real returns", "growth",
+     "Inflation is the general rise in prices over time. A return is only useful after inflation "
+     "if it grows faster than prices. Cash savings can lose buying power when inflation is higher "
+     "than the interest paid."),
+    ("time_horizon", "Time horizon and investing", "risk",
+     "Time horizon is how long you expect to keep money invested before you need it. A longer "
+     "horizon gives investments more time to recover from falls, but it does not remove the risk "
+     "of loss. Money needed within a few years is usually kept in cash."),
+    ("rebalancing", "Rebalancing a portfolio", "risk",
+     "Rebalancing means returning a mix of investments to its intended balance after markets "
+     "move. It can keep risk closer to what you chose, but it may involve costs and tax, so "
+     "check the details before acting."),
 ]
 
 

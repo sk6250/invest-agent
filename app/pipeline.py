@@ -3,7 +3,7 @@ from app.agents.compliance import run_compliance
 from app.agents.fairness import run_fairness
 from app.agents.guidance import run_guidance
 from app.agents.intent import run_intent
-from app.agents.rag import run_rag
+from app.knowledge import run_knowledge as run_rag
 from app.config import settings
 from app.guardrails import check_input
 from app.router import decide, queue_for_human, ESCALATE_MESSAGE

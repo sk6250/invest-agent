@@ -1,4 +1,5 @@
 """rag.py - Agent 2: find the most relevant notes (BM25 keyword search, no installs)."""
+import difflib
 import math
 import re
 from pathlib import Path
@@ -18,7 +19,7 @@ STOPWORDS = {
     "on", "for", "and", "or", "can", "should", "would", "could", "will", "with",
     "about", "if", "so", "as", "at", "by", "this", "that", "there", "any", "some",
     "when", "which", "who", "from", "into", "have", "has", "had", "but", "all", "one",
-    "put", "want", "get",
+    "put", "want", "get", "difference", "between",
 }
 
 
@@ -56,13 +57,25 @@ class BM25Index:
         for d in docs:
             for term in set(d["tokens"]):
                 self.df[term] = self.df.get(term, 0) + 1
+        self.vocab = list(self.df.keys())
 
     def idf(self, term: str) -> float:
         df = self.df.get(term, 0)
         return math.log(1 + (self.n - df + 0.5) / (df + 0.5))
 
+    def expand(self, terms: set) -> set:
+        """Spelling tolerance: 'guida' becomes 'guidan' if close enough."""
+        out = set()
+        for term in terms:
+            if term in self.df:
+                out.add(term)
+                continue
+            close = difflib.get_close_matches(term, self.vocab, n=1, cutoff=0.8)
+            out.add(close[0] if close else term)
+        return out
+
     def search(self, query: str, top_k: int = TOP_K) -> list:
-        terms = set(tokenize(query))
+        terms = self.expand(set(tokenize(query)))
         if not terms:
             return []
         max_score = sum(self.idf(t) for t in terms) * (K1 + 1)

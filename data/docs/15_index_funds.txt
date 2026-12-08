@@ -1,0 +1,6 @@
+TITLE: Index tracking funds
+SOURCE: SYNTHETIC (written for this demo, not official guidance)
+TOPIC: funds
+LAST_REVIEWED: 2026-11
+
+An index tracking fund aims to follow the performance of a market index rather than pick individual investments. Costs are often lower than actively managed funds, but the fund still falls when the market it tracks falls.

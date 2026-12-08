@@ -113,3 +113,20 @@ if __name__ == "__main__":
 
     print("\nWhat these tokens WOULD cost on real Claude (placeholder prices):")
     print(f"  ${estimate_cost(1270, 540):.5f}")
+
+
+# ---- BUDGET GUARD: stop real calls once estimated spend reaches the cap ----
+BUDGET_CAP_USD = 4.0
+
+
+def spent_usd() -> float:
+    if not LOG_FILE.exists():
+        return 0.0
+    return sum(json.loads(line)["cost_usd"] for line in LOG_FILE.read_text().splitlines() if line)
+
+
+def check_budget() -> None:
+    if calls_today() >= settings.max_calls_per_day:
+        raise BudgetExceeded(f"Daily limit of {settings.max_calls_per_day} real calls reached")
+    if spent_usd() >= BUDGET_CAP_USD:
+        raise BudgetExceeded(f"Estimated spend reached ${BUDGET_CAP_USD}. Real calls stopped.")

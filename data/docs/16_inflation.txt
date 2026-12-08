@@ -1,0 +1,6 @@
+TITLE: Inflation and real returns
+SOURCE: SYNTHETIC (written for this demo, not official guidance)
+TOPIC: growth
+LAST_REVIEWED: 2026-11
+
+Inflation is the general rise in prices over time. A return is only useful after inflation if it grows faster than prices. Cash savings can lose buying power when inflation is higher than the interest paid.

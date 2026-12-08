@@ -1,0 +1,10 @@
+[
+  {"title": "ISAs (GOV.UK)", "url": "https://www.gov.uk/individual-savings-accounts",
+   "summary": "Official guidance on individual savings accounts, including how they work and the current rules, which are set by government and can change."},
+  {"title": "Pensions and retirement (MoneyHelper)", "url": "https://www.moneyhelper.org.uk/en/pensions-and-retirement",
+   "summary": "Free impartial guidance on pensions, options at retirement and where to get help choosing."},
+  {"title": "Investing basics (MoneyHelper)", "url": "https://www.moneyhelper.org.uk/en/everyday-money/investing",
+   "summary": "Free impartial guidance on the basics of investing and the risks involved."},
+  {"title": "ScamSmart (FCA)", "url": "https://www.fca.org.uk/scamsmart",
+   "summary": "FCA guidance on recognising investment scams, including promises of guaranteed returns and pressure to act quickly."}
+]

@@ -1,4 +1,4 @@
-## Results (mock LLM, free placeholder model)
+# Investment AI Solution
 
 | Metric | Result |
 |---|---|
